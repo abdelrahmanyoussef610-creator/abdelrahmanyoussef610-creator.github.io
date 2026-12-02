@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.impostersquad.game",
+    "sha256_cert_fingerprints": ["23:23:18:81:5B:0E:1C:7C:50:2A:B4:34:8D:44:F6:BD:DD:5A:B7:23:8F:38:41:E7:86:F1:A2:D7:62:35:2E:E6"]
+  }
+}]
