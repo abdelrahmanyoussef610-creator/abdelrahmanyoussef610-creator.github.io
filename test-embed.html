@@ -1,22 +1,25 @@
 <!doctype html>
 <html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>embed test</title></head>
+<title>embed test 2 (itch-style scrolling=no)</title></head>
 <body style="margin:0;background:#333;color:#fff;font-family:monospace">
 <div id="info" style="padding:8px;font-size:12px;white-space:pre-wrap">measuring...</div>
-<div>800px frame:</div>
-<iframe id="f1" src="https://abdelrahmanyoussef610-creator.github.io/Imposter_Squad/" width="480" height="800" style="border:2px solid red;max-width:100%"></iframe>
-<div>560px frame:</div>
-<iframe id="f2" src="https://abdelrahmanyoussef610-creator.github.io/Imposter_Squad/" width="480" height="560" style="border:2px solid lime;max-width:100%"></iframe>
+<div>800px frame scrolling=no:</div>
+<iframe id="f1" src="https://abdelrahmanyoussef610-creator.github.io/Imposter_Squad/" width="480" height="800" scrolling="no" style="border:2px solid red;max-width:100%"></iframe>
+<div>560px frame scrolling=no:</div>
+<iframe id="f2" src="https://abdelrahmanyoussef610-creator.github.io/Imposter_Squad/" width="480" height="560" scrolling="no" style="border:2px solid lime;max-width:100%"></iframe>
 <script>
 function meas(f){
   try{
     const d=f.contentDocument, se=d.scrollingElement, w=f.contentWindow;
-    const app=d.getElementById('app');
+    const sc=d.getElementById('scroll');
     const r={innerH:w.innerHeight, docScrollH:se.scrollHeight, docClientH:se.clientHeight,
-      appScrollH:app?app.scrollHeight:null, bodyOverflow:getComputedStyle(d.body).overflow,
-      htmlOverflow:getComputedStyle(d.documentElement).overflow};
+      bodyOv:getComputedStyle(d.body).overflow, htmlOv:getComputedStyle(d.documentElement).overflow,
+      hasScrollDiv:!!sc};
     se.scrollTop=600; r.docScrollTopAfter=se.scrollTop;
-    if(app){app.scrollTop=600; r.appScrollTopAfter=app.scrollTop;}
+    if(sc){r.scScrollH=sc.scrollHeight; r.scClientH=sc.clientHeight; sc.scrollTop=600; r.scScrollTopAfter=sc.scrollTop;
+      const ov=getComputedStyle(sc); r.scOverflowY=ov.overflowY;}
+    const last=d.querySelector('footer');
+    if(last&&sc){const lr=last.getBoundingClientRect(); r.footerInViewAtBottom=(sc.scrollTop=sc.scrollHeight, last.getBoundingClientRect().top < w.innerHeight);}
     return r;
   }catch(e){return {err:String(e)}}
 }
@@ -25,6 +28,6 @@ function go(){
   document.getElementById('info').textContent=JSON.stringify(out,null,1);
 }
 let n=0;
-document.getElementById('f1').onload=document.getElementById('f2').onload=()=>{if(++n===2)setTimeout(go,3000)};
-setTimeout(go,12000);
+document.getElementById('f1').onload=document.getElementById('f2').onload=()=>{if(++n===2)setTimeout(go,3500)};
+setTimeout(go,14000);
 </script></body></html>
