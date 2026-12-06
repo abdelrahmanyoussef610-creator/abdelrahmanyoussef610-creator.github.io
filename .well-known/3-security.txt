@@ -1,0 +1,5 @@
+Contact: mailto:abdelrahmanyoussef610@gmail.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: ar, en
+Canonical: https://abdelrahmanyoussef610-creator.github.io/.well-known/security.txt
+Policy: https://abdelrahmanyoussef610-creator.github.io/Imposter_Squad/terms.html
