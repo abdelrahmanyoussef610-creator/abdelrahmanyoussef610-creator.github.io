@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdelrahmanyoussef610-creator.github.io/squad/sitemap.xml
