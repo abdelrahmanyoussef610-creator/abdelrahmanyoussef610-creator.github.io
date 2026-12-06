@@ -8,7 +8,9 @@
   function ar(){return root.getAttribute('data-lang')==='ar'}
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]})}
   var LAT=/[A-Za-z][A-Za-z0-9._\-\/=:;()'*+]*(?: [A-Za-z0-9][A-Za-z0-9._\-\/=:;()'*+]*)*/g;
-  function bd(s){s=String(s==null?'':s);if(!ar())return esc(s);var o='',i=0,m;LAT.lastIndex=0;while((m=LAT.exec(s))){o+=esc(s.slice(i,m.index))+'<bdi dir=\"ltr\">'+m[0].split(' ').map(function(t){return '<span class=\"nb\">'+esc(t)+'</span>'}).join(' ')+'</bdi>';i=m.index+m[0].length}return o+esc(s.slice(i))}
+  var CODE=/<[A-Za-z][^>]*>|[A-Za-z][A-Za-z0-9-]*(?:: ?|=)[^\u0600-\u06FF\n]*[A-Za-z0-9)'";=]/g;
+  function bdw(s){var o='',i=0,m;LAT.lastIndex=0;while((m=LAT.exec(s))){o+=esc(s.slice(i,m.index))+'<bdi dir=\"ltr\">'+m[0].split(' ').map(function(t){return '<span class=\"nb\">'+esc(t)+'</span>'}).join(' ')+'</bdi>';i=m.index+m[0].length}return o+esc(s.slice(i))}
+  function bd(s){s=String(s==null?'':s);if(!ar())return esc(s);var o='',i=0,m;CODE.lastIndex=0;while((m=CODE.exec(s))){if(m[0].length<30)continue;o+=bdw(s.slice(i,m.index))+'<code class=\"cd\" dir=\"ltr\">'+esc(m[0])+'</code>';i=m.index+m[0].length}return o+bdw(s.slice(i))}
   var HARD=['csp','framing','nosniff','referrer','permissions'];
   var SOFT={
     csp:{fail:['مفيش هيدر Content-Security-Policy. ده طبقة حماية إضافية، مش معناه إن الموقع مخترق.','No Content-Security-Policy header. This is an extra protective layer, not a sign the site is compromised.'],
