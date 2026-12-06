@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://abdelrahmanyoussef610-creator.github.io/squad/</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://abdelrahmanyoussef610-creator.github.io/squad/modes.html</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://abdelrahmanyoussef610-creator.github.io/squad/play.html</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://abdelrahmanyoussef610-creator.github.io/squad/stats.html</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://abdelrahmanyoussef610-creator.github.io/squad/faq.html</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://abdelrahmanyoussef610-creator.github.io/squad/about.html</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://abdelrahmanyoussef610-creator.github.io/squad/privacy.html</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://abdelrahmanyoussef610-creator.github.io/squad/scan.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://abdelrahmanyoussef610-creator.github.io/squad/checks.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://abdelrahmanyoussef610-creator.github.io/squad/about.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://abdelrahmanyoussef610-creator.github.io/squad/privacy.html</loc><changefreq>monthly</changefreq></url>
 </urlset>

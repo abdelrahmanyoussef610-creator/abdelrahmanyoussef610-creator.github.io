@@ -1,64 +1,16 @@
 <!doctype html>
-<html lang="ar" dir="rtl" data-lang="ar">
+<html lang="ar">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title data-ar="فاحص المواقع — Imposter Squad" data-en="Website checker — Imposter Squad">فاحص المواقع — Imposter Squad</title>
-<meta name="description" data-ar="افحص هيدرز أي موقع وتاجات السيو وأساسيات الموبايل. النتيجة بنسبة وتقرير." data-en="Check any website for security, SEO and mobile basics. Get a score and a report." content="افحص أي موقع: الهيدرز والسيو والموبايل. النتيجة بنسبة وتقرير.">
-<meta name="theme-color" content="#12172B">
-<meta property="og:title" content="Imposter Squad">
-<meta property="og:description" content="أرقام حقيقية من داخل اللعبة: الزيارات، الأجهزة، والدول.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="assets/icon.png">
-<link rel="icon" href="assets/icon.png">
-<link rel="apple-touch-icon" href="assets/icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
-<script>(function(){try{var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e2){}var l=q||localStorage.getItem('isq_site_lang');if(l!=='ar'&&l!=='en'){l=((navigator.language||'ar').toLowerCase().indexOf('ar')===0)?'ar':'en';}var d=document.documentElement;d.setAttribute('data-lang',l);d.setAttribute('lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr');}catch(e){}})();</script>
-</head><body data-page="scan">
-<header class="hdr">
-  <div class="hdr-in">
-    <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34"><span>Imposter Squad</span></a>
-    <nav class="nav" aria-label="menu"><a class="nav-a" href="index.html"><span class="t-ar">الرئيسية</span><span class="t-en">Home</span></a><a class="nav-a" href="modes.html"><span class="t-ar">المودات</span><span class="t-en">Modes</span></a><a class="nav-a" href="play.html"><span class="t-ar">إزاي تلعب</span><span class="t-en">How to play</span></a><a class="nav-a" href="stats.html"><span class="t-ar">الزوار</span><span class="t-en">Visitors</span></a><a class="nav-a on" href="scan.html"><span class="t-ar">فاحص المواقع</span><span class="t-en">Site checker</span></a><a class="nav-a" href="faq.html"><span class="t-ar">الأسئلة</span><span class="t-en">FAQ</span></a><a class="nav-a" href="about.html"><span class="t-ar">عن اللعبة</span><span class="t-en">About</span></a></nav>
-    <button class="langbtn" id="langbtn" type="button" aria-label="language">EN</button>
-  </div>
-</header><main class="wrap sec" id="scan-page">
-  <h1 class="page-h"><span class="t-ar">فاحص المواقع</span><span class="t-en">Website checker</span></h1>
-  <p class="page-sub"><span class="t-ar">حط لينك أي موقع، والفاحص يجيب الصفحة بنفسه ويطلعلك نسبة وتقرير: الهيدرز والسيو والموبايل. بيعرض بس اللي لقاه فعلاً.</span><span class="t-en">Paste the link of any website. The checker fetches the page itself and returns a score and a report on headers, SEO and mobile basics. It only reports what it actually found.</span></p>
-  <div class="card" style="margin-bottom:14px"><p><span class="t-ar">الفاحص ده بيشوف الهيدرز وتاجات السيو وأساسيات الصفحة اللي الزائر ومحركات البحث بيشوفوها، مش اختبار اختراق ولا فحص للثغرات. النسبة كمان بتتحدد بالاستضافة: الاستضافات المجانية زي GitHub Pages مابتسمحش تضيف هيدرز الحماية، علشان كده لعبة على GitHub Pages بتقف عند حوالي ٦٧٪.</span><span class="t-en">This checker looks at the headers, SEO tags and page basics that a visitor or search engine sees. It is not a security audit and does not test for vulnerabilities. The score is also capped by the host: free hosts like GitHub Pages do not let you set protective headers, which is why a site there tops out around 67%.</span></p></div>
-  <form class="scanform" id="scanform" autocomplete="off">
-    <input id="scanurl" type="text" inputmode="url" dir="ltr" placeholder="example.com" aria-label="URL" maxlength="2000">
-    <button class="btn btn-gold" id="scanbtn" type="submit"><span class="t-ar">افحص</span><span class="t-en">Scan</span></button>
-  </form>
-  <div id="scanout" aria-live="polite"></div>
-  <p class="stats-note"><span class="t-ar">الفاحص بيطلب الصفحة مرة واحدة زي أي زائر، ومابيحفظش الصفحة ولا النتيجة. الحد ١٥ فحص كل ١٠ دقايق. مش بيقدر يقرا تاريخ انتهاء الشهادة، فمش بيحكم عليه.</span><span class="t-en">The checker requests the page once like any visitor and stores neither the page nor the result. Limit: 15 scans per 10 minutes. It cannot read a certificate's expiry date, so it does not judge it.</span></p>
-</main><footer class="ftr">
-  <div class="wrap ftr-in">
-    <div class="ftr-brand"><img src="assets/icon.png" alt="" width="30" height="30"><b>Imposter Squad</b></div>
-    <div class="ftr-links">
-      <a href="modes.html"><span class="t-ar">المودات</span><span class="t-en">Modes</span></a>
-      <a href="play.html"><span class="t-ar">إزاي تلعب</span><span class="t-en">How to play</span></a>
-      <a href="stats.html"><span class="t-ar">الزوار</span><span class="t-en">Visitors</span></a>
-      <a href="scan.html"><span class="t-ar">فاحص المواقع</span><span class="t-en">Site checker</span></a>
-      <a href="faq.html"><span class="t-ar">الأسئلة</span><span class="t-en">FAQ</span></a>
-      <a href="about.html"><span class="t-ar">عن اللعبة</span><span class="t-en">About</span></a>
-      <a href="privacy.html"><span class="t-ar">الخصوصية</span><span class="t-en">Privacy</span></a>
-      <a href="https://abdelrahmanyoussef610-creator.github.io/Imposter_Squad/terms.html"><span class="t-ar">الشروط</span><span class="t-en">Terms</span></a>
-    </div>
-    <div class="ftr-links social">
-      <a href="https://abdelrahmanyoussef610-creator.github.io/Imposter_Squad/" target="_blank" rel="noopener"><span class="t-ar">اللعبة</span><span class="t-en">Play the game</span></a>
-      <a href="https://abdelrahmanyoussef610.itch.io/imposter-squad" target="_blank" rel="noopener">itch.io</a>
-      <a href="https://www.tiktok.com/@imposter_squad" target="_blank" rel="noopener">TikTok</a>
-      <a href="https://github.com/abdelrahmanyoussef610-creator/Imposter_Squad" target="_blank" rel="noopener">GitHub</a>
-      <a href="mailto:abdelrahmanyoussef610@gmail.com"><span class="t-ar">كلمني</span><span class="t-en">Email</span></a>
-    </div>
-    <p class="ftr-cc">© 2026 Imposter Squad · <span class="t-ar">كل الحقوق محفوظة</span><span class="t-en">All rights reserved</span> · <span class="t-ar">اتعملت بمعرفة</span><span class="t-en">Made by</span> <a href="about.html">Abdelrahman Youssef</a></p>
-  </div>
-</footer>
-<script src="assets/stats-config.js"></script>
-<script src="assets/site.js" defer></script>
-<script src="assets/scan.js" defer></script>
+<title>Last Site Check</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="index.html">
+<script>(function(){try{location.replace('index.html'+location.search)}catch(e){}})();</script>
+<meta http-equiv="refresh" content="0;url=index.html">
+</head>
+<body style="background:#12172B;color:#E8EAF6;font-family:system-ui,sans-serif;padding:40px;text-align:center">
+<p>Last Site Check</p>
+<p><a href="index.html" style="color:#FFD54A">index.html</a></p>
 </body>
 </html>
